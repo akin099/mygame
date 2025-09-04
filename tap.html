@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tap New Color</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 24px;
+      font-family: Arial, sans-serif;
+      color: white;
+      transition: background 0.3s;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  Tap Anywhere 👆
+
+  <script>
+    function randomColor() {
+      const r = Math.floor(Math.random() * 256);
+      const g = Math.floor(Math.random() * 256);
+      const b = Math.floor(Math.random() * 256);
+      return `rgb(${r}, ${g}, ${b})`;
+    }
+
+    document.body.addEventListener("click", () => {
+      document.body.style.background = randomColor();
+    });
+  </script>
+</body>
+</html>
